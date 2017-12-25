@@ -1,0 +1,394 @@
+Angular V5 Training Course
+Course: Angular V5 Training Course
+
+Duration​: 40 hours with demos and hands-on labs
+Focus​:Master Angular (Angular 2+, incl. Angular 5) and build awesome, reactive web
+apps with the successor of Angularjs
+Targeted Audience:
+Format: This course combines lecture, discussion and demonstrations with hands-on
+labs.
+Language / Tools​: Javascript, Sublime, Node,Git
+React js ​ ​course has been designed for Client- Side Developer, Web Developer, Web
+Designers.
+
+ Course Objectives: What You’ll Learn
+
+Develop modern, complex, responsive and scalable web applications with Angular
+Fully understand the architecture behind an Angular application and how to use it
+Use their gained, deep understanding of the Angular fundamentals to quickly establish
+themselves as frontend developers
+Create single-page applications with on of the most modern JavaScript frameworks out there
+Working within in a dynamic, hands-on learning environment, attendees will be able to:
+
+Course Structure:​ This program is an experiential program to develop knowledge and skills through
+practical examples
+
+Audience & Prerequisites: Who Should Attend
+
+Participants of this program should have good understanding of HTML & Javascript.
+Workshop Topics Covered
+
+Topics Covered
+
+Legend: [P] New Section Presentation, [D] New Section Demo, [L] New Section Lab
+
+Getting Started with Angular V5
+
+1. What is Angular?
+2. Angular vs Angular vs Angular
+3. CLI Deep Dive & Troubleshooting
+4. Project Setup and First App
+5. Editing the First App
+6. The Course Structure
+7. How to get the Most out of the Course
+8. What is TypeScript?
+9. A Basic Project Setup using Bootstrap for Styling
+10. Where to find the Course Source Code
+Creating Components with Angular V5
+1. Module Introduction
+2. How an Angular App gets Loaded and Started
+3. Components are Important!
+4. Creating a New Component
+5. Understanding the Role of AppModule and Component Declaration
+6. Using Custom Components
+Understanding data, property, event binding
+1. Creating Components with the CLI & Nesting Components
+2. Working with Component Templates
+3. Working with Component Styles
+4. Fully Understanding the Component Selector
+5. Practicing Components
+6. What is Data Binding?
+7. String Interpolation
+8. Property Binding
+9. Property Binding vs String Interpolation
+10. Event Binding
+11. Bindable Properties and Events
+12. Passing and Using Data with Event Binding
+13. Two-Way-Data Binding
+14. Important FormsModule is Required for Two-Way-Binding!
+15. Combining all Forms of Databinding
+16. Practicing Databinding
+17. question
+18. Understanding Directives
+19. Using ngIf to Output Data Conditionally
+20. Enhancing ngIf with an Else Condition
+21. Styling Elements Dynamically with ng Style
+22. Applying CSS Classes Dynamically with ng Class
+23. Outputting Lists with ngFor
+Practicing Directives
+question
+Getting the Index when using ngFor
+
+Nested Component and accessing child Template
+● Module Introduction
+● Splitting Apps into Components
+● Property & Event Binding Overview
+● Binding to Custom Properties
+● Assigning an Alias to Custom Properties
+● Binding to Custom Events
+● Assigning an Alias to Custom Events
+● Custom Property and Event Binding Summary
+● Understanding View Encapsulation
+● More on View Encapsulation
+● Using Local References in Templates
+● Getting Access to the Template & DOM with @ViewChild
+● Projecting Content into Components with ng-content
+● Understanding the Component Lifecycle
+● Seeing Lifecycle Hooks in Action
+● Lifecycle Hooks and Template Access
+● Getting Access to ng-content with @ContentChild
+● Wrap Up
+Practicing Property & Event Binding and View Encapsulation
+Directives in Angular components
+● Directives Deep Dive
+● Module Introduction
+● ngFor and ngIf Recap
+● ngClass and ngStyle Recap
+● Creating a Basic Attribute Directive
+● Using the Renderer to build a Better Attribute Directive
+● More about the Renderer
+● Using HostListener to Listen to Host Events
+● Using HostBinding to Bind to Host Properties
+● Binding to Directive Properties
+● What Happens behind the Scenes on Structural Directives
+● Building a Structural Directive
+● Understanding ngSwitch
+Services and Dependency Injection
+● Course Project - Directives
+● Building and Using a Dropdown Directive
+● New Section
+● Using Services & Dependency Injection
+● Module Introduction
+● Why would you Need Services?
+● Creating a Logging Service
+● Injecting the Logging Service into Components
+● Creating a Data Service
+● Understanding the Hierarchical Injector
+● How many Instances of Service Should It Be?
+● Injecting Services into Services
+● Using Services for Cross-Component Communication
+● Practicing Services
+New Section
+● Course Project - Services & Dependency Injection
+● Introduction
+● Setting up the Services
+● Managing Recipes in a Recipe Service
+● Using a Service for Cross-Component Communication
+● Adding the Shopping List Service
+● Using Services for "Push Notifications"
+● Adding Ingredients to Recipes
+● Passing Ingredients from Recipes to the Shopping List (via a Service)
+-
+Understanding routing in Angular Apps
+● Changing Pages with Routing
+● Why do we need a Router?
+● Understanding the Example Project
+● Setting up and Loading Routes
+● Navigating with Router Links
+● Understanding Navigation Paths
+● Styling Active Router Links
+● Navigating Programmatically
+● Using Relative Paths in Programmatic Navigation
+● Passing Parameters to Routes
+● Fetching Route Parameters
+● Fetching Route Parameters Reactively
+● An Important Note about Route Observables
+● Passing Query Parameters and Fragments
+● Retrieving Query Parameters and Fragments
+● Practicing and some Common Gotchas
+● Setting up Child (Nested) Routes
+● Using Query Parameters - Practice
+● Configuring the Handling of Query Parameters
+● Redirecting and Wildcard Routes
+● Important Redirection Path Matching
+● Outsourcing the Route Configuration
+● An Introduction to Guards
+● Protecting Routes with canActivate
+● Protecting Child (Nested) Routes with canActivateChild
+● Using a Fake Auth Service
+● Controlling Navigation with canDeactivate
+● Passing Static Data to a Route
+● Resolving Dynamic Data with the resolve Guard
+● Understanding Location Strategies
+● Wrap Up
+-
+Routing SPA in angular applications
+● Course Project - Routing
+● Planning the General Structure
+● Setting Up Routes
+● Adding Navigation to the App
+● Marking Active Routes
+● Fixing Page Reload Issues
+● Child Routes Challenge
+● Adding Child Routing Together
+● Configuring Route Parameters
+● Passing Dynamic Parameters to Links
+● Styling Active Recipe Items
+● Adding Editing Routes
+● Retrieving Route Parameters
+● Programmatic Navigation to the Edit Page
+● One Note about Route Observables
+Understanding Observables RXJS Reactive programming
+● Understanding Observables
+● Module Introduction
+● Analyzing a Built-in Angular Observable
+● Building & Using a First Simple Observable
+● Building & Using a Custom Observable from Scratch
+● Unsubscribe!
+● Where to learn more
+● Using Subjects to Pass AND Listen to Data
+● Understanding Observable Operators
+● Wrap Up
+-
+Course Project - Observables
+Improving the Reactive Service with Observables (Subjects)
+Creating dynamic components in Angular JS
+● Create Dynamic Components in Angular
+● Angular Tab Component Overview
+● Declare a Template within a Template using `ng-template` in Angular
+● Pass a Reference of an ng-template to a Component and Render it in Angular
+● Pass Data to a Dynamic ng-template using ngTemplateOutlet Context in Angular
+● Define an Anchor Point Where to Render Dynamic Components in Angular
+● Dynamically Instantiate an Angular Component
+● Destroy a Dynamically Instantiated Angular Component
+Angular Template and Model Driven Forms
+● Handling Forms in Angular Apps
+● Module Introduction
+● Why do we Need Angular's Help?
+● Template-Driven (TD) vs Reactive Approach
+● An Example Form
+● TD Creating the Form and Registering the Controls
+● TD Submitting and Using the Form
+● TD Understanding Form State
+● TD Accessing the Form with @ViewChild
+● TD Adding Validation to check User Input
+● Built-in Validators & Using HTML Validation
+● TD Using the Form State
+● TD Outputting Validation Error Messages
+● TD Set Default Values with ngModel Property Binding
+● TD Using ngModel with Two-Way-Binding
+● TD Grouping Form Controls
+● TD Handling Radio Buttons
+● TD Setting and Patching Form Values
+● TD Using Form Data
+● TD Resetting Forms
+● Practicing Template-Driven Forms
+● Introduction to the Reactive Approach
+● Reactive Setup
+● Reactive Creating a Form in Code
+● Reactive Syncing HTML and Form
+● Reactive Submitting the Form
+● Reactive Adding Validation
+● Reactive Getting Access to Controls
+● Reactive Grouping Controls
+● Reactive Arrays of Form Controls (FormArray)
+● Reactive Creating Custom Validators
+● Reactive Using Error Codes
+● Reactive Creating a Custom Async Validator
+● Reactive Reacting to Status or Value Changes
+● Reactive Setting and Patching Values
+● Practicing Reactive Forms
+Course Project - Forms
+Introduction
+●
+● TD Adding the Shopping List Form
+● Adding Validation to the Form
+● Allowing the Selection of Items in the List
+● Loading the Shopping List Items into the Form
+● Updating existing Items
+● Resetting the Form
+● Allowing the the User to Clear (Cancel) the Form
+● Allowing the Deletion of Shopping List Items
+● Creating the Template for the (Reactive) Recipe Edit Form
+● Creating the Form For Editing Recipes
+● Syncing HTML with the Form
+● Adding Ingredient Controls to a Form Array
+● Adding new Ingredient Controls
+● Validating User Input
+● Submitting the Recipe Edit Form
+● Adding a Delete and Clear (Cancel) Functionality
+● Redirecting the User (after Deleting a Recipe)
+● Adding an Image Preview
+● Providing the Recipe Service Correctly
+● Deleting Ingredients and Some Finishing Touches
+Pipes in angular js
+-
+● Using Pipes to Transform Output
+● Introduction & Why Pipes are Useful
+● Using Pipes
+● Parametrizing Pipes
+● Where to learn more about Pipes
+● Chaining Multiple Pipes
+● Creating a Custom Pipe
+● Parametrizing a Custom Pipe
+● Example Creating a Filter Pipe
+● Pure and Impure Pipes (or How to "fix" the Filter Pipe)
+● Understanding the "async" Pipe
+● Practicing Pipes
+● Question
+HTTP requests using angularJS
+● Making Http Requests
+● MUST READ Angular and Http
+● Introduction & How Http Requests Work in SPAs
+● Example App & Backend Setup
+● Sending Requests (Example POST Request)
+● Adjusting Request Headers
+● Sending GET Requests
+● Sending a PUT Request
+● Transform Responses Easily with Observable Operators (map())
+● Using the Returned Data
+● Catching Http Errors
+● Using the "async" Pipe with Http Requests
+● Course Project - Http
+● Introduction
+● Setting up Firebase as a Dummy Backend
+● Sending PUT Requests to Save Data
+● GETting Back the Recipes
+● Transforming Response Data to Prevent Errors
+Authentication & Route Protection in Angular Apps
+Programming practise for angular V5
+● Using Angular Modules & Optimizing Apps
+● Module Introduction
+● The Idea behind Modules
+● Understanding the App Module
+● Understanding Feature Modules
+● Creating a Recipe Feature Module
+● Registering Routes in a Feature Module
+● Understanding Shared Modules
+● Creating a Shared Module
+● Creating a Shopping List Feature Module
+● Loading Components via Selectors vs Routing
+● A Common Gotcha
+● Creating the Auth Feature Module
+● Understanding Lazy Loading
+● Adding Lazy Loading to the Recipes Module
+● Protecting Lazy Loaded Routes with canLoad
+● How Modules and Services Work Together
+● Understanding the Core Module
+● Creating a Basic Core Module
+● Restructuring Services to use the Child Injector
+● Using Ahead-of-Time Compilation
+● How to use AoT Compilation with the CLI
+● Preloading Lazy Loaded Routes
+● Wrap Up
+Deploying application
+-
+Deploying an Angular App
+Module Introduction
+● Deployment Preparations and Important Steps
+● Example Deploying to AWS S
+● Bonus The HttpClient
+● Module Introduction
+● The Documentation
+● Unlocking
+● Request Configuration and Response
+● Requesting Events
+● Settings Headers
+● Http Parameters
+● Progress
+● Interceptors
+● Modifying Requests in Interceptors
+● Multiple Interceptors
+● Wrap Up
+Useful Resources & Links
+Server side rendering angular app SSR
+● Bonus Angular Universal
+● Module Introduction
+● A Look at the Prerequisites
+● Creating the Server Main File (main.server.ts)
+● Working on the tsconfig Configuration
+● Handling SSR as a New App (in .angular-cli.json)
+● Creating the Server
+● Wrap Up
+● Useful Resources & Links
+Testing angular application
+● A Basic Introduction to Unit Testing in Angular Apps
+● About this Section
+● Introduction
+● Why Unit Tests?
+● Analyzing the Testing Setup (as created by the CLI)
+● Running Tests (with the CLI)
+● Adding a Component and some fitting Tests
+● Testing Dependencies Components and Services
+● Simulating Async Tasks
+● Using "fakeAsync" and "tick"
+● Isolated vs Non-Isolated Tests
+● Further Resources & Where to Go Next
+● Course Roundup
+Optimizing angular App
+● About the Course Update & Angular
+● What Changed with Angular ?
+● Custom Project & Workflow Setup
+● Initializing the Project
+● Setting up the Basic Project Files
+● Installing the Core Dependencies
+● Filling the Project Files with Some Life
+● index.html & Polyfills
+● Installing Development Dependencies
+● Setting up a Development Workflow
+● Finishing & Using the Development Workflow
+● Make sure to read this lecture to avoid strange errors in the next lecture.
+● Lazy Loading + AoT Temporarily Broken
+● Setting up a Production Workflow
+● Adding Types & Fixing Bugs
+● Finishing Touches
